@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+
+# Rendered on demand, or only for posting
+never_fall.mp4
+linkedin.mp4
